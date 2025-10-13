@@ -1,103 +1,158 @@
+import Banner from "@/component/Home/Banner";
+import { CourseCard } from "@/component/Home/Course";
+import { FeatureCard } from "@/component/Home/FeatureCard";
+import LiveClass from "@/component/Home/LiveClass";
+import  { Marquee } from "@/component/Home/Marquee";
+import OngoingBatch from "@/component/Home/OngoingBatch";
+import ParentTeam from "@/component/Home/ParentTeam";
 import Image from "next/image";
+import icon1 from '../public/image 61.png';
+import icon2 from '../public/image 62.png';
+import icon3 from '../public/image 63.png';
+import { SuccessGallerySlider } from "@/component/Home/SuccessGallerySlider";
+import { TestimonialSlider } from "@/component/Home/TestmonialSlider";
+
+import { ContactForm } from "@/component/Home/ContactForm";
+import { HelpSection } from "@/component/Home/HelpSection";
+import Alfabic from "@/component/Home/Alfabic";
+
+import { MarqueeCard } from "@/component/Home/MarqueeCard";
+  const cards = [
+    {
+      icon: icon1,
+      title: "স্পোকেন ইংলিশ",
+      subtitle: "৩ কোর্সেস",
+      bgColor: "bg-cyan-100",
+    },
+    {
+      icon: icon2,
+      title: "গাণিতিক দক্ষতা",
+      subtitle: "৪ কোর্সেস",
+      bgColor: "bg-pink-100",
+    },
+    {
+      icon: icon3,
+      title: "ড্রয়িং শিখি",
+      subtitle: "৩ কোর্সেস",
+      bgColor: "bg-amber-100",
+    },
+    {
+      icon: icon1,
+      title: "পোকার ইংলিশ",
+      subtitle: "৩ কোর্সেস",
+      bgColor: "bg-cyan-100",
+    },
+    {
+      icon: icon2,
+      title: "মানসিক দুসতা",
+      subtitle: "৪ কোর্সেস",
+      bgColor: "bg-pink-100",
+    },
+  ]
+
+    const testimonials = [
+    {
+      text: '"My child loves Alfabic! The interactive phonics lessons have significantly improved her reading skills!"',
+      author: "Sarah A., Parent",
+      rating: 4,
+    },
+    {
+      text: '"Fun and educational!" The spoken English course has boosted my son\'s confidence. He even started participating in school debates! Alfabic is a game-changer.',
+      author: "Ahmad K., Parent",
+      rating: 4,
+    },
+    {
+      text: '"My child loves Alfabic! The interactive phonics lessons have significantly improved her reading skills!"',
+      author: "Sarah A., Parent",
+      rating: 4,
+    },
+    {
+      text: '"Fun and educational!" The spoken English course has boosted my son\'s confidence. He even started participating in school debates! Alfabic is a game-changer.',
+      author: "Ahmad K., Parent",
+      rating: 4,
+    },
+  ]
+
+  const successStories = [
+    {
+      videoThumbnail: "/course-3.jpg",
+      testimonial:
+        "Rahim confidently presented a speech at his school, earning applause from teachers and peers for her fluency and clarity.",
+      studentName: "Karim Hasan",
+      studentAge: 9,
+      studentAvatar: "/instructor-1.jpg",
+      course: "Spoken English",
+    },
+    {
+      videoThumbnail: "/course-2.jpg",
+      testimonial:
+        "Sara mastered mental math techniques and now solves complex calculations in seconds, impressing everyone at school competitions.",
+      studentName: "Sara Ahmed",
+      studentAge: 10,
+      studentAvatar: "/instructor-2.jpg",
+      course: "Abacus Mental Math",
+    },
+    {
+      videoThumbnail: "/course-1.jpg",
+      testimonial:
+        "Ali overcame his fear of public speaking and delivered an outstanding presentation that earned him first place in the school competition.",
+      studentName: "Ali Rahman",
+      studentAge: 11,
+      studentAvatar: "/instructor-3.jpg",
+      course: "Public Speaking",
+    },
+  ]
 
 export default function Home() {
-  return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+  return (
+    <div>
+      <Banner/>
+      <section className="mb-16 max-w-[1350px] mx-auto lg:mt-90">
+          
+          <Marquee speed="normal" pauseOnHover>
+            {cards.map((card, index) => (
+              <MarqueeCard
+                key={index}
+                icon={card.icon}
+                title={card.title}
+                subtitle={card.subtitle}
+                bgColor={card.bgColor}
+              />
+            ))}
+          </Marquee>
+        </section>
+      <CourseCard/>
+      <OngoingBatch/>
+      <LiveClass/>
+      <ParentTeam/>
+       <Alfabic/>
+        {/* Success Gallery Section */}
+        <section className="mt-20 px-2 lg:px-0 max-w-[1350px] mx-auto">
+          <h2 className="mb-8 text-4xl text-center lg:text-left lg:text-4xl font-bold">
+            Our Students&apos; <span className="text-[#5E2F7D]">Success Gallery</span>
+          </h2>
+
+          <SuccessGallerySlider stories={successStories} />
+        </section>
+
+        {/* Testimonials Section */}
+        <section className="mt-20 px-7 lg:px-0 max-w-[1350px] mx-auto">
+          <h2 className="mb-12 text-center text-4xl font-bold">
+            <span className="text-teal-600">What Our Learners</span> and Parents Say
+          </h2>
+
+          <TestimonialSlider testimonials={testimonials} />
+        </section>
+
+       <section className="mt-20 px-4 lg:px-0 max-w-[1440px] mx-auto">
+          <ContactForm />
+        </section>
+
+        {/* Help Section */}
+        <section className="mt-20 max-w-[1440px] mx-auto">
+          <HelpSection />
+        </section>
     </div>
-  );
+  )
 }
