@@ -86,7 +86,7 @@ export default function LiveClass() {
 
           {/* Content */}
           <div className="relative z-10 py-40">
-            <div className="grid grid-cols-1 gap-18 lg:gap-6 md:grid-cols-1  lg:grid-cols-4">
+            <div className="grid grid-cols-1 gap-18 lg:gap-6 md:grid-cols-2  lg:grid-cols-4">
               {liveClasses.map((classItem, index) => (
                 <LiveClassCard key={index} {...classItem} />
               ))}

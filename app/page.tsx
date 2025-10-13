@@ -108,7 +108,7 @@ export default function Home() {
   return (
     <div>
       <Banner/>
-      <section className="mb-16 max-w-[1350px] mx-auto lg:mt-90">
+      <section className="mb-16 max-w-[1350px] mx-auto mt-0 md:mt-70 lg:mt-90">
           
           <Marquee speed="normal" pauseOnHover>
             {cards.map((card, index) => (

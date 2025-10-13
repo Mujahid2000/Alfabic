@@ -50,11 +50,11 @@ const Alfabic = () => {
           </div>
 
           <div className="relative z-10">
-            <h2 className="mb-12 md:absolute md:z-50 text-3xl text-center lg:text-4xl font-bold text-teal-600">Why Choose Alfabic?</h2>
+            <h2 className="md:mb-18 lg:mb-12 md:absolute md:z-50 text-3xl text-center lg:text-4xl font-bold text-teal-600">Why Choose Alfabic?</h2>
             <div className="hidden lg:absolute -top-20 z-40 h-27 w-27 -left-15 rounded-full bg-[#BDFFFA]  ">
 
             </div>
-            <div className="grid grid-cols-1 gap-12 lg:grid-cols-4">
+            <div className="grid grid-cols-1 gap-12 lg:grid-cols-4 md:py-5 py-0">
               {/* Student Image */}
               <div className="relative flex items-center justify-center lg:col-span-1">
                 <div className="" />
@@ -63,7 +63,7 @@ const Alfabic = () => {
                   alt="Happy student"
                   width={420}
                   height={311}
-                  className="relative hidden md:block mt-24.5  z-10 object-contain w-[420px] h-[311px] "
+                  className="relative hidden lg:block mt-24.5  z-10 object-contain w-[420px] h-[311px] "
                 
                 />
               </div>
