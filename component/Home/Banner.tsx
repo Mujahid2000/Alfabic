@@ -6,7 +6,7 @@ import childImage from '../../public/Group 201.png'; // Assuming this is in publ
 export default function Banner() {
   return (
     <div 
-      className="py-10 h-screen max-w-[1440px] mx-auto relative" // Added bg classes for image visibility
+      className="py-10 mt-0 lg:mt-25 h-screen max-w-[1440px] mx-auto relative" // Added bg classes for image visibility
       style={{ backgroundImage: `url(${bannerImage1.src})`, width: "100%", height: "100%" }} // Fixed: Use .src for Next.js image import
     >
       <div className="container px-10"> {/* Wrapper for responsive padding */}
