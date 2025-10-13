@@ -139,3 +139,7 @@
     transform: translateX(-100%);
   }
 }
+
+.shadowClass{
+  box-shadow: 0 0 37px 0 rgba(0, 0, 0, 0.06);
+}

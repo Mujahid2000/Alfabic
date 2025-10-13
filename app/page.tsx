@@ -52,23 +52,23 @@ import { MarqueeCard } from "@/component/Home/MarqueeCard";
 
     const testimonials = [
     {
-      text: '"My child loves Alfabic! The interactive phonics lessons have significantly improved her reading skills!"',
+      text: "My child loves Alfabic! The interactive phonics lessons have significantly improved her reading skills!",
       author: "Sarah A., Parent",
       rating: 4,
     },
     {
-      text: '"Fun and educational!" The spoken English course has boosted my son\'s confidence. He even started participating in school debates! Alfabic is a game-changer.',
+      text: "The spoken English course has boosted my son's confidence. He even started participating in school debates! Alfabic is a game-changer.",
       author: "Ahmad K., Parent",
       rating: 4,
     },
     {
       text: '"My child loves Alfabic! The interactive phonics lessons have significantly improved her reading skills!"',
       author: "Sarah A., Parent",
-      rating: 4,
+      rating: 5,
     },
     {
-      text: '"Fun and educational!" The spoken English course has boosted my son\'s confidence. He even started participating in school debates! Alfabic is a game-changer.',
-      author: "Ahmad K., Parent",
+      text: 'My child loves Alfabic! The interactive phonics lessons have significantly improved her reading skills!”',
+      author: "Sarah A., Parent",
       rating: 4,
     },
   ]
@@ -129,7 +129,7 @@ export default function Home() {
        <Alfabic/>
         {/* Success Gallery Section */}
         <section className="mt-20 px-2 lg:px-0 max-w-[1350px] mx-auto">
-          <h2 className="mb-8 text-4xl text-center lg:text-left lg:text-4xl font-bold">
+          <h2 className="mb-8 text-4xl text-center lg:text-left lg:text-4xl font-poppins font-bold">
             Our Students&apos; <span className="text-[#5E2F7D]">Success Gallery</span>
           </h2>
 
@@ -137,7 +137,7 @@ export default function Home() {
         </section>
 
         {/* Testimonials Section */}
-        <section className="mt-20 px-7 lg:px-0 max-w-[1350px] mx-auto">
+        <section className="mt-20  px-7 lg:px-0 max-w-[1350px] mx-auto">
           <h2 className="mb-12 text-center text-4xl font-bold">
             <span className="text-teal-600">What Our Learners</span> and Parents Say
           </h2>

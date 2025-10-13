@@ -47,7 +47,7 @@ export default function OngoingBatch() {
 
     return (
         <div className="max-w-[1440px] mx-auto px-5 lg:px-13">
-            <h1>Ongoing Batch</h1>
+            <h1  className="text-4xl py-9 font-poppins capitalize font-semibold">Ongoing <span className="text-[#5E2F7D]"> Batches</span> </h1>
             <div>
             <MarqueeAnimation speed="normal" pauseOnHover>
             {

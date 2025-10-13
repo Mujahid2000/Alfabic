@@ -28,7 +28,7 @@ import { FeatureCard } from './FeatureCard';
   ]
 const Alfabic = () => {
     return (
-        <section className="relative lg:-mt-20 max-w-[1350px] lg:max-h-[420px] mx-auto  rounded-3xl bg-[#E6F8F7] px-12 py-16">
+        <section className="relative lg:-mt-50 max-w-[1350px] lg:max-h-[420px] mx-auto  rounded-3xl bg-[#E6F8F7] px-12 py-16">
           {/* Decorative Elements */}
           <div className="pointer-events-none absolute right-8 top-8 h-16 w-16 opacity-60">
             <Image
@@ -63,7 +63,7 @@ const Alfabic = () => {
                   alt="Happy student"
                   width={420}
                   height={311}
-                  className="relative hidden md:block mt-22.5  z-10 object-contain w-[420px] h-[311px] "
+                  className="relative hidden md:block mt-24.5  z-10 object-contain w-[420px] h-[311px] "
                 
                 />
               </div>

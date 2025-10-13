@@ -43,25 +43,25 @@ export function TestimonialSlider({ testimonials }: TestimonialSliderProps) {
     setCurrentIndex((prev) => (prev <= 0 ? maxIndex : prev - 1))
   }
 
-  return (
-    <div className="relative">
-      <div className="overflow-hidden">
+  return ( 
+    <div className="relative ">
+      <div className="overflow-hidden ">
         <div
-          className="flex transition-transform duration-500 ease-in-out"
+          className="flex my-6 transition-transform duration-500 ease-in-out"
           style={{ transform: `translateX(-${currentIndex * (100 / cardsPerView)}%)` }}
         >
           {testimonials.map((testimonial, index) => (
             <div key={index} className="flex-shrink-0 px-2 md:px-4" style={{ width: `${100 / cardsPerView}%` }}>
-              <div className="rounded-2xl bg-white p-6 shadow-md md:p-8">
-                <div className="mb-4 flex gap-1">
+              <div className="rounded-2xl bg-white p-6 shadowClass md:p-8">
+                <div className="mb-4 flex justify-center gap-1">
                   {[...Array(testimonial.rating)].map((_, i) => (
                     <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400 md:h-5 md:w-5" />
                   ))}
                 </div>
 
-                <p className="mb-4 text-sm text-gray-700 md:mb-6 md:text-base">{testimonial.text}</p>
+                <p className="mb-4 text-sm text-gray-700 md:mb-6 text-center md:text-base">{testimonial.text}</p>
 
-                <p className="text-xs font-medium text-gray-900 md:text-sm">— {testimonial.author}</p>
+                <p className="text-xs font-medium text-gray-900 text-center md:text-sm">— {testimonial.author}</p>
               </div>
             </div>
           ))}
